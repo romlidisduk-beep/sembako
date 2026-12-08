@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T03:41:05.172687+07:00",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T02:26:46.465721+07:00",
+  "date": "2026-12-09",
   "areas": [
     "gresik",
     "lamongan"
@@ -17,7 +17,7 @@
   },
   "records": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "gresik",
       "marketId": "45",
       "location": "Pasar Baru",
@@ -28,17 +28,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Baru, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=gresikkab&pasar=45",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=45",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "gresik",
       "marketId": "46",
       "location": "Pasar Kota",
@@ -49,17 +49,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Kota, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=gresikkab&pasar=46",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=46",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -70,17 +70,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=gresikkab&pasar=123",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=123",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -91,17 +91,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=lamongankab&pasar=53",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=53",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -112,17 +112,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=lamongankab&pasar=54",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=54",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -133,17 +133,17 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=lamongankab&pasar=55",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=55",
+      "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -154,14 +154,14 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 19500,
+      "price": 28000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-08&kabkota=lamongankab&pasar=121",
-      "unitPrice": 19500.0
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=121",
+      "unitPrice": 28000.0
     }
   ],
   "trends": [
@@ -291,9 +291,9 @@
       "commodityKey": "bawang-merah",
       "commodity": "Bawang merah",
       "unit": "kg",
-      "latestPrice": 19500.0,
-      "previousAverage": 30809.52380952381,
-      "changePercent": -36.70788253477589,
+      "latestPrice": 28000.0,
+      "previousAverage": 29119.047619047622,
+      "changePercent": -3.843008994276379,
       "signal": "TURUN",
       "reason": "Harga terbaru minimal 2% di bawah rata-rata tujuh hari."
     },
@@ -445,11 +445,11 @@
       "commodityKey": "bawang-merah",
       "commodity": "Bawang merah",
       "unit": "kg",
-      "latestPrice": 19500.0,
-      "previousAverage": 28928.571428571428,
-      "changePercent": -32.59259259259259,
-      "signal": "TURUN",
-      "reason": "Harga terbaru minimal 2% di bawah rata-rata tujuh hari."
+      "latestPrice": 28000.0,
+      "previousAverage": 27714.285714285714,
+      "changePercent": 1.0309278350515483,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "lamongan",
@@ -476,9 +476,9 @@
   ],
   "errors": [],
   "nationalReferences": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "panelBapanas": "Belum pernah berhasil diambil otomatis — cek manual",
-    "pihps": "150,0,0,0,0",
+    "pihps": "0,50,0,0,0",
     "bpsGresik": "Belum pernah berhasil diambil otomatis — cek manual",
     "bpsLamongan": "Belum pernah berhasil diambil otomatis — cek manual",
     "hppKdmp": 6500,
