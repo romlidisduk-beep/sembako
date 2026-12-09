@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T02:26:46.465721+07:00",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T05:15:47.104939+07:00",
+  "date": "2026-12-10",
   "areas": [
     "gresik",
     "lamongan"
@@ -13,11 +13,11 @@
   "coverage": {
     "marketRecords": 7,
     "retailRecords": 0,
-    "partial": false
+    "partial": true
   },
   "records": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "gresik",
       "marketId": "45",
       "location": "Pasar Baru",
@@ -32,13 +32,13 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Baru, Kabupaten Gresik",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=45",
       "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "gresik",
       "marketId": "46",
       "location": "Pasar Kota",
@@ -53,13 +53,13 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Kota, Kabupaten Gresik",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=46",
       "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -74,34 +74,13 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=gresikkab&pasar=123",
       "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-09",
-      "area": "lamongan",
-      "marketId": "53",
-      "location": "Pasar Sidoharjo",
-      "sourceType": "pasar rakyat",
-      "commodityKey": "bawang-merah",
-      "commodity": "Bawang merah",
-      "brand": "Komoditas pasar",
-      "productName": "Bawang merah",
-      "size": "1 kg",
-      "unit": "kg",
-      "price": 28000,
-      "priceType": "survei",
-      "stockStatus": "terpantau",
-      "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
-      "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=53",
-      "unitPrice": 28000.0
-    },
-    {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -116,13 +95,13 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Babat, Kabupaten Lamongan",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=54",
       "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -137,13 +116,13 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=55",
       "unitPrice": 28000.0
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -158,9 +137,30 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-09",
+      "observedAt": "cache 2026-12-09",
       "address": "Pasar Mantup, Kabupaten Lamongan",
       "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=121",
+      "unitPrice": 28000.0
+    },
+    {
+      "date": "2026-12-10",
+      "area": "lamongan",
+      "marketId": "53",
+      "location": "Pasar Sidoharjo",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "bawang-merah",
+      "commodity": "Bawang merah",
+      "brand": "Komoditas pasar",
+      "productName": "Bawang merah",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 28000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "cache 2026-12-09",
+      "address": "Pasar Sidoharjo, Kabupaten Lamongan",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-09&kabkota=lamongankab&pasar=53",
       "unitPrice": 28000.0
     }
   ],
@@ -292,8 +292,8 @@
       "commodity": "Bawang merah",
       "unit": "kg",
       "latestPrice": 28000.0,
-      "previousAverage": 29119.047619047622,
-      "changePercent": -3.843008994276379,
+      "previousAverage": 29261.904761904763,
+      "changePercent": -4.312449145646871,
       "signal": "TURUN",
       "reason": "Harga terbaru minimal 2% di bawah rata-rata tujuh hari."
     },
@@ -446,8 +446,8 @@
       "commodity": "Bawang merah",
       "unit": "kg",
       "latestPrice": 28000.0,
-      "previousAverage": 27714.285714285714,
-      "changePercent": 1.0309278350515483,
+      "previousAverage": 27857.14285714286,
+      "changePercent": 0.5128205128205072,
       "signal": "NORMAL",
       "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
@@ -474,11 +474,13 @@
       "reason": "Komoditas tidak berhasil dibaca pada tanggal laporan."
     }
   ],
-  "errors": [],
+  "errors": [
+    "Semua sumber gagal hari ini - menampilkan cache cadangan dari 2026-12-09."
+  ],
   "nationalReferences": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "panelBapanas": "Belum pernah berhasil diambil otomatis — cek manual",
-    "pihps": "0,50,0,0,0",
+    "pihps": "8,7,9,4,5",
     "bpsGresik": "Belum pernah berhasil diambil otomatis — cek manual",
     "bpsLamongan": "Belum pernah berhasil diambil otomatis — cek manual",
     "hppKdmp": 6500,
