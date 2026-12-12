@@ -1,28 +1,18 @@
 {
-  "generatedAt": "2026-12-12T07:23:51.796317+07:00",
-  "tanggalAnalisis": "2026-12-12",
+  "generatedAt": "2026-12-13T06:01:35.462424+07:00",
+  "tanggalAnalisis": "2026-12-13",
   "periode": "14 hari terakhir",
   "metodologi": "Momentum harga produsen 14 hari (BI PIHPS) diproyeksikan konservatif 7 hari (setengah kekuatan momentum). Bukan jaminan — harga konsumen mengikuti dengan jeda 1-2 minggu.",
   "totalDipantau": 19,
   "totalWaspadaNaik": 11,
   "items": [
     {
-      "komoditas": "Cabai Merah Besar",
-      "hargaProdusen": 43750,
-      "perubahan14HariPct": 29.82,
+      "komoditas": "Cabai Rawit Merah",
+      "hargaProdusen": 72750,
+      "perubahan14HariPct": 27.07,
       "naikTigaHari": false,
-      "proyeksi7Hari": 50274,
-      "proyeksiPct": 14.91,
-      "sinyal": "WASPADA NAIK",
-      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
-    },
-    {
-      "komoditas": "Cabai Merah Keriting",
-      "hargaProdusen": 62500,
-      "perubahan14HariPct": 22.07,
-      "naikTigaHari": false,
-      "proyeksi7Hari": 69397,
-      "proyeksiPct": 11.04,
+      "proyeksi7Hari": 82598,
+      "proyeksiPct": 13.54,
       "sinyal": "WASPADA NAIK",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -43,6 +33,16 @@
       "naikTigaHari": true,
       "proyeksi7Hari": 29084,
       "proyeksiPct": 6.15,
+      "sinyal": "WASPADA NAIK",
+      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
+    },
+    {
+      "komoditas": "Cabai Rawit Hijau",
+      "hargaProdusen": 45500,
+      "perubahan14HariPct": 9.77,
+      "naikTigaHari": false,
+      "proyeksi7Hari": 47723,
+      "proyeksiPct": 4.89,
       "sinyal": "WASPADA NAIK",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
