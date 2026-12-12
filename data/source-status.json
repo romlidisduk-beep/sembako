@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:57:45.638460+07:00",
+  "generatedAt": "2026-12-12T07:24:15.183901+07:00",
   "items": [
     {
       "status": "tidak-dijangkau",
@@ -14,7 +14,7 @@
       "url": "https://data.badanpangan.go.id/"
     },
     {
-      "status": "blokir-otomatis",
+      "status": "aktif",
       "id": "pihps",
       "nama": "PIHPS Bank Indonesia",
       "url": "https://www.bi.go.id/hargapangan/TabelHarga/ProdusenDaerah"
