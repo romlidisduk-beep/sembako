@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:54:12.591728+07:00",
+  "generatedAt": "2026-12-17T21:08:55.057665+07:00",
   "records": [
     {
       "tanggal": "2026-12-17",
@@ -24,7 +24,7 @@
       "catatan": "Harga Pembelian Pemerintah dari Bapanas/KDMP, bukan hasil transaksi harian di lapangan. Nilainya tetap sampai ada Perbadan/SK baru."
     },
     {
-      "tanggal": "2026-12-16",
+      "tanggal": "2026-12-17",
       "kabupaten": "Jawa Timur (tingkat produsen)",
       "kecamatan": "-",
       "desaKelurahan": "-",
@@ -43,7 +43,7 @@
     },
     {
       "sumber": "PIHPS / Bank Indonesia",
-      "status": "50,0,100,100,150",
+      "status": "0,0,50,100,250",
       "ok": true
     },
     {
