@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T20:05:00.204958+07:00",
+  "generatedAt": "2026-12-21T23:47:43.121978+07:00",
   "records": [
     {
-      "tanggal": "2026-12-19",
+      "tanggal": "2026-12-21",
       "kabupaten": "Gresik",
       "kecamatan": "-",
       "desaKelurahan": "-",
@@ -13,7 +13,7 @@
       "catatan": "Harga Pembelian Pemerintah dari Bapanas/KDMP, bukan hasil transaksi harian di lapangan. Nilainya tetap sampai ada Perbadan/SK baru."
     },
     {
-      "tanggal": "2026-12-19",
+      "tanggal": "2026-12-21",
       "kabupaten": "Lamongan",
       "kecamatan": "-",
       "desaKelurahan": "-",
@@ -24,14 +24,14 @@
       "catatan": "Harga Pembelian Pemerintah dari Bapanas/KDMP, bukan hasil transaksi harian di lapangan. Nilainya tetap sampai ada Perbadan/SK baru."
     },
     {
-      "tanggal": "2026-12-18",
+      "tanggal": "2026-12-21",
       "kabupaten": "Jawa Timur (tingkat produsen)",
       "kecamatan": "-",
       "desaKelurahan": "-",
       "lokasi": "BI PIHPS - Harga Produsen",
       "komoditas": "Beras Kualitas Bawah I",
       "kualitas": "produsen",
-      "hargaPerKg": 14650.0,
+      "hargaPerKg": 14750.0,
       "catatan": "Harga indikatif tingkat produsen dari PIHPS Bank Indonesia (sumber resmi, bukan transaksi pasar/kios). Dipublikasi harian."
     }
   ],
@@ -43,7 +43,7 @@
     },
     {
       "sumber": "PIHPS / Bank Indonesia",
-      "status": "0,0,0,250,0",
+      "status": "100,0,100,0,50",
       "ok": true
     },
     {
