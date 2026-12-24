@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T21:46:22.336479+07:00",
+  "generatedAt": "2026-12-24T21:46:52.380700+07:00",
   "records": [
     {
-      "tanggal": "2026-12-23",
+      "tanggal": "2026-12-24",
       "kabupaten": "Gresik",
       "kecamatan": "-",
       "desaKelurahan": "-",
@@ -13,7 +13,7 @@
       "catatan": "Harga Pembelian Pemerintah dari Bapanas/KDMP, bukan hasil transaksi harian di lapangan. Nilainya tetap sampai ada Perbadan/SK baru."
     },
     {
-      "tanggal": "2026-12-23",
+      "tanggal": "2026-12-24",
       "kabupaten": "Lamongan",
       "kecamatan": "-",
       "desaKelurahan": "-",
@@ -43,7 +43,7 @@
     },
     {
       "sumber": "PIHPS / Bank Indonesia",
-      "status": "50,100,0,0,150",
+      "status": "0,400,250,100,0",
       "ok": true
     },
     {
