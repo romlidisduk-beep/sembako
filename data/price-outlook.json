@@ -1,28 +1,38 @@
 {
-  "generatedAt": "2026-12-24T21:47:17.926331+07:00",
-  "tanggalAnalisis": "2026-12-24",
+  "generatedAt": "2026-12-25T21:40:08.059210+07:00",
+  "tanggalAnalisis": "2026-12-25",
   "periode": "14 hari terakhir",
   "metodologi": "Momentum harga produsen 14 hari (BI PIHPS) diproyeksikan konservatif 7 hari (setengah kekuatan momentum). Bukan jaminan — harga konsumen mengikuti dengan jeda 1-2 minggu.",
   "totalDipantau": 21,
-  "totalWaspadaNaik": 8,
+  "totalWaspadaNaik": 7,
   "items": [
     {
       "komoditas": "Cabai Merah Besar",
       "hargaProdusen": 71900,
-      "perubahan14HariPct": 73.88,
+      "perubahan14HariPct": 72.63,
       "naikTigaHari": false,
-      "proyeksi7Hari": 98460,
-      "proyeksiPct": 36.94,
+      "proyeksi7Hari": 98010,
+      "proyeksiPct": 36.31,
       "sinyal": "WASPADA NAIK",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
       "komoditas": "Cabai Merah Keriting",
       "hargaProdusen": 74850,
-      "perubahan14HariPct": 26.97,
+      "perubahan14HariPct": 26.54,
       "naikTigaHari": false,
-      "proyeksi7Hari": 84944,
-      "proyeksiPct": 13.49,
+      "proyeksi7Hari": 84784,
+      "proyeksiPct": 13.27,
+      "sinyal": "WASPADA NAIK",
+      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
+    },
+    {
+      "komoditas": "Minyak Goreng Curah",
+      "hargaProdusen": 21550,
+      "perubahan14HariPct": 2.86,
+      "naikTigaHari": false,
+      "proyeksi7Hari": 21859,
+      "proyeksiPct": 1.43,
       "sinyal": "WASPADA NAIK",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -33,16 +43,6 @@
       "naikTigaHari": false,
       "proyeksi7Hari": 14856,
       "proyeksiPct": 1.4,
-      "sinyal": "WASPADA NAIK",
-      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
-    },
-    {
-      "komoditas": "Minyak Goreng Curah",
-      "hargaProdusen": 21550,
-      "perubahan14HariPct": 2.62,
-      "naikTigaHari": false,
-      "proyeksi7Hari": 21832,
-      "proyeksiPct": 1.31,
       "sinyal": "WASPADA NAIK",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -67,16 +67,6 @@
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
-      "komoditas": "Telur Ayam Ras Segar",
-      "hargaProdusen": 26900,
-      "perubahan14HariPct": 1.7,
-      "naikTigaHari": false,
-      "proyeksi7Hari": 27129,
-      "proyeksiPct": 0.85,
-      "sinyal": "WASPADA NAIK",
-      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
-    },
-    {
       "komoditas": "Minyak Goreng Kemasan Bermerk 2",
       "hargaProdusen": 22500,
       "perubahan14HariPct": 1.12,
@@ -89,20 +79,20 @@
     {
       "komoditas": "Minyak Goreng Kemasan Bermerk 1",
       "hargaProdusen": 22950,
-      "perubahan14HariPct": 0.88,
+      "perubahan14HariPct": 0.66,
       "naikTigaHari": false,
-      "proyeksi7Hari": 23051,
-      "proyeksiPct": 0.44,
+      "proyeksi7Hari": 23025,
+      "proyeksiPct": 0.33,
       "sinyal": "PANTAU",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
-      "komoditas": "Bawang Merah Ukuran Sedang",
-      "hargaProdusen": 33750,
-      "perubahan14HariPct": 0.45,
+      "komoditas": "Telur Ayam Ras Segar",
+      "hargaProdusen": 26900,
+      "perubahan14HariPct": 0.56,
       "naikTigaHari": false,
-      "proyeksi7Hari": 33825,
-      "proyeksiPct": 0.22,
+      "proyeksi7Hari": 26975,
+      "proyeksiPct": 0.28,
       "sinyal": "PANTAU",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -119,30 +109,40 @@
     {
       "komoditas": "Daging Sapi Kualitas 1",
       "hargaProdusen": 147500,
-      "perubahan14HariPct": -0.71,
+      "perubahan14HariPct": -0.57,
       "naikTigaHari": false,
-      "proyeksi7Hari": 146979,
-      "proyeksiPct": -0.35,
+      "proyeksi7Hari": 147077,
+      "proyeksiPct": -0.29,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
       "komoditas": "Bawang Putih Ukuran Sedang",
       "hargaProdusen": 27900,
-      "perubahan14HariPct": -0.89,
+      "perubahan14HariPct": -0.71,
       "naikTigaHari": false,
-      "proyeksi7Hari": 27776,
-      "proyeksiPct": -0.44,
+      "proyeksi7Hari": 27801,
+      "proyeksiPct": -0.36,
+      "sinyal": "STABIL",
+      "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
+    },
+    {
+      "komoditas": "Bawang Merah Ukuran Sedang",
+      "hargaProdusen": 33750,
+      "perubahan14HariPct": -0.74,
+      "naikTigaHari": false,
+      "proyeksi7Hari": 33626,
+      "proyeksiPct": -0.37,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
       "komoditas": "Daging Sapi Kualitas 2",
       "hargaProdusen": 134150,
-      "perubahan14HariPct": -1.0,
+      "perubahan14HariPct": -1.18,
       "naikTigaHari": false,
-      "proyeksi7Hari": 133482,
-      "proyeksiPct": -0.5,
+      "proyeksi7Hari": 133359,
+      "proyeksiPct": -0.59,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -157,22 +157,22 @@
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
-      "komoditas": "Daging Ayam Ras Segar",
-      "hargaProdusen": 36600,
-      "perubahan14HariPct": -2.27,
+      "komoditas": "Cabai Rawit Hijau",
+      "hargaProdusen": 41900,
+      "perubahan14HariPct": -2.22,
       "naikTigaHari": false,
-      "proyeksi7Hari": 36185,
-      "proyeksiPct": -1.13,
+      "proyeksi7Hari": 41436,
+      "proyeksiPct": -1.11,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
     {
-      "komoditas": "Cabai Rawit Hijau",
-      "hargaProdusen": 41900,
-      "perubahan14HariPct": -2.33,
+      "komoditas": "Daging Ayam Ras Segar",
+      "hargaProdusen": 36600,
+      "perubahan14HariPct": -2.66,
       "naikTigaHari": false,
-      "proyeksi7Hari": 41412,
-      "proyeksiPct": -1.17,
+      "proyeksi7Hari": 36113,
+      "proyeksiPct": -1.33,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     },
@@ -209,10 +209,10 @@
     {
       "komoditas": "Cabai Rawit Merah",
       "hargaProdusen": 60600,
-      "perubahan14HariPct": -16.18,
+      "perubahan14HariPct": -17.89,
       "naikTigaHari": false,
-      "proyeksi7Hari": 55697,
-      "proyeksiPct": -8.09,
+      "proyeksi7Hari": 55180,
+      "proyeksiPct": -8.94,
       "sinyal": "STABIL",
       "sumber": "BI PIHPS - Harga Produsen Jawa Timur"
     }

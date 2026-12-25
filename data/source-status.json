@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:47:41.323492+07:00",
+  "generatedAt": "2026-12-25T21:40:50.407932+07:00",
   "items": [
     {
       "status": "tidak-dijangkau",
@@ -8,7 +8,7 @@
       "url": "https://panelharga.badanpangan.go.id/beranda"
     },
     {
-      "status": "aktif",
+      "status": "tidak-dijangkau",
       "id": "bapanas-data",
       "nama": "Data Pangan Bapanas",
       "url": "https://data.badanpangan.go.id/"
